@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171613">
+  <meta name="description" content="Urban Class — moda casual feminina e masculina. Estilo, conforto e elegância para todos os dias.">
+  <title>Urban Class — Moda casual com personalidade</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script type="module" src="js/store.js"></script>
+</head>
+<body>
+  <div class="announcement">FRETE GRÁTIS em compras acima de R$ 299 <span>·</span> Consulte condições pelo WhatsApp</div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Urban Class início"><span class="brand-name">Urban<span>Class</span></span><span class="brand-sub">MODA CASUAL</span></a>
+    <button class="icon-button mobile-menu" type="button" aria-label="Abrir menu" data-action="menu"><i data-lucide="menu"></i></button>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a href="#colecao" data-gender="Feminino">Feminino</a><a href="#colecao" data-gender="Masculino">Masculino</a>
+      <a href="#colecao" data-category="Novidades">Novidades</a><a href="#colecao" data-category="Promoções">Promoções</a>
+    </nav>
+    <label class="search-box" data-action="search-toggle"><i data-lucide="search"></i><input id="search-input" type="search" placeholder="O que você procura?" aria-label="Buscar produtos"><kbd>⌘ K</kbd></label>
+    <div class="header-actions">
+      <button class="icon-button favorites-trigger" type="button" aria-label="Ver favoritos" data-action="favorites"><i data-lucide="heart"></i><span class="count-badge" id="favorites-count">0</span></button>
+      <button class="icon-button" type="button" aria-label="Abrir sacola" data-action="cart"><i data-lucide="shopping-bag"></i><span class="count-badge" id="cart-count">0</span></button>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-label="Coleção Urban Class">
+      <img src="assets/urban-class-hero.jpeg" alt="Banner Urban Class: moda casual para mulheres e homens">
+      <a class="hero-cta-hotspot" href="#colecao" aria-label="Conheça a coleção Urban Class"></a>
+    </section>
+    <section class="benefits" aria-label="Benefícios"><div><i data-lucide="truck"></i><p><b>Entrega para todo Brasil</b><small>Frete grátis acima de R$ 299</small></p></div><div><i data-lucide="shield-check"></i><p><b>Compra segura</b><small>Seus dados protegidos</small></p></div><div><i data-lucide="refresh-cw"></i><p><b>Troca fácil</b><small>Até 30 dias para trocar</small></p></div><div><i data-lucide="sparkles"></i><p><b>Feito para durar</b><small>Qualidade em cada detalhe</small></p></div></section>
+    <section class="category-section section-wrap">
+      <div class="section-heading"><div><span class="eyebrow">ENCONTRE SEU ESTILO</span><h2>Vista quem você é</h2></div><a href="#colecao" class="text-link">Ver todas as peças <i data-lucide="arrow-up-right"></i></a></div>
+      <div class="category-grid"><button class="category-tile women" data-gender="Feminino"><span>URBAN WOMAN</span><strong>Feminino</strong><i data-lucide="arrow-up-right"></i></button><button class="category-tile men" data-gender="Masculino"><span>URBAN MAN</span><strong>Masculino</strong><i data-lucide="arrow-up-right"></i></button></div>
+    </section>
+    <section class="collection-section section-wrap" id="colecao">
+      <div class="section-heading collection-heading"><div><span class="eyebrow">CURADORIA URBAN CLASS</span><h2 id="collection-title">Favoritos da estação</h2></div><a href="#colecao" id="clear-filters" class="text-link">Ver coleção completa <i data-lucide="arrow-up-right"></i></a></div>
+      <div class="collection-toolbar"><div class="filter-chips" id="category-filters" aria-label="Filtrar por categoria"></div><label class="sort-select">Ordenar por <select id="sort-select" aria-label="Ordenar produtos"><option value="featured">Em destaque</option><option value="newest">Mais recentes</option><option value="price-low">Menor preço</option><option value="price-high">Maior preço</option></select></label></div>
+      <div class="product-grid" id="product-grid" aria-live="polite"></div>
+      <p class="empty-state" id="empty-state" hidden>Nenhum produto encontrado. Tente outra busca ou categoria.</p>
+    </section>
+    <section class="editorial">
+      <div class="editorial-photo"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=85" alt="Amigas aproveitando um dia de compras"></div>
+      <div class="editorial-copy"><span class="eyebrow light">NOVAS POSSIBILIDADES</span><h2>Um guarda-roupa<br>com mais <em>intenção.</em></h2><p>Descubra combinações versáteis, tecidos confortáveis e aquele toque especial que transforma o básico.</p><a href="#colecao" class="button button-outline">Explore as novidades <i data-lucide="arrow-right"></i></a></div>
+    </section>
+    <section class="newsletter section-wrap"><span class="eyebrow">CARTA URBAN</span><h2>Inspire-se. Vista-se. Repita.</h2><p>Novidades, ideias de estilo e vantagens especiais direto na sua caixa de entrada.</p><form id="newsletter-form"><label class="visually-hidden" for="newsletter-email">Seu e-mail</label><input id="newsletter-email" type="email" placeholder="Seu melhor e-mail" required><button class="button button-dark" type="submit">Quero receber <i data-lucide="arrow-right"></i></button></form><small>Ao se cadastrar, você concorda com nossa política de privacidade.</small></section>
+  </main>
+  <footer class="site-footer"><div class="footer-main"><div class="footer-brand"><a class="brand brand-light" href="#"><span class="brand-name">Urban<span>Class</span></span><span class="brand-sub">MODA CASUAL</span></a><p>Seu estilo, do seu jeito.<br>Moda casual para acompanhar a vida real.</p><div class="social-links"><a href="https://www.instagram.com/" target="_blank" rel="noreferrer" aria-label="Instagram"><i data-lucide="camera"></i></a><a href="https://www.facebook.com/" target="_blank" rel="noreferrer" aria-label="Comunidade"><i data-lucide="users"></i></a><a href="https://www.pinterest.com/" target="_blank" rel="noreferrer" aria-label="Pinterest"><i data-lucide="bookmark"></i></a></div></div><div><h3>Explore</h3><a href="#colecao" data-gender="Feminino">Feminino</a><a href="#colecao" data-gender="Masculino">Masculino</a><a href="#colecao" data-category="Novidades">Novidades</a><a href="#colecao" data-category="Promoções">Promoções</a></div><div><h3>Atendimento</h3><a href="mailto:oi@urbanclass.com.br?subject=Fale%20conosco">Fale conosco</a><a href="mailto:oi@urbanclass.com.br?subject=Trocas%20e%20devolu%C3%A7%C3%B5es">Trocas e devoluções</a><a href="mailto:oi@urbanclass.com.br?subject=Envio%20e%20entrega">Envio e entrega</a><a href="mailto:oi@urbanclass.com.br?subject=Perguntas%20frequentes">Perguntas frequentes</a></div><div><h3>Fale com a gente</h3><p>Seg a sex, das 9h às 18h</p><a href="mailto:oi@urbanclass.com.br">oi@urbanclass.com.br</a><a href="#" data-action="whatsapp">WhatsApp</a></div></div><div class="footer-bottom"><span>© 2026 Urban Class. Loja demonstrativa — todos os dados e produtos são fictícios.</span><a href="admin.html">Painel demonstrativo</a><span>Feito para vestir bons momentos.</span></div></footer>
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Sacola de compras" aria-hidden="true"><div class="drawer-head"><div><span class="eyebrow">SUA SELEÇÃO</span><h2>Sacola <span id="drawer-cart-count">(0)</span></h2></div><button class="icon-button" data-action="close-cart" aria-label="Fechar sacola"><i data-lucide="x"></i></button></div><div class="cart-items" id="cart-items"></div><div class="cart-empty" id="cart-empty"><i data-lucide="shopping-bag"></i><h3>Sua sacola está vazia</h3><p>Encontre algo que tenha a sua cara.</p><button class="button button-dark" data-action="close-cart">Continuar comprando</button></div><div class="cart-summary" id="cart-summary"><div class="subtotal"><span>Subtotal</span><b id="cart-total">R$ 0,00</b></div><small>Frete e descontos calculados no atendimento.</small><button class="button button-gold checkout-button" data-action="checkout">Finalizar pelo WhatsApp <i data-lucide="arrow-up-right"></i></button></div></aside>
+  <div class="modal-backdrop" id="product-modal" aria-hidden="true"><section class="product-modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-product-name"><button class="icon-button modal-close" data-action="close-modal" aria-label="Fechar"><i data-lucide="x"></i></button><div id="modal-content"></div></section></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
